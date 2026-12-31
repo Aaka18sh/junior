@@ -1,0 +1,15 @@
+# Environment & Secrets
+.env
+.env.local
+.dev.vars
+
+# Dependencies & Build Artifacts
+node_modules/
+.wrangler/
+dist/
+
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

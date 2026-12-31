@@ -1,0 +1,6 @@
+name = "junior-openrouter-proxy"
+main = "cloudflare-worker.js"
+compatibility_date = "2025-08-01"
+
+# Configure your secret securely via CLI (never commit API keys):
+#   npx wrangler secret put OPENROUTER_API_KEY
